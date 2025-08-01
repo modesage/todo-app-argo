@@ -1,0 +1,31 @@
+# Ignore node_modules – they'll be installed fresh in the container
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Git and GitHub stuff
+.git
+.github
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local environment files (optional: remove if needed in image)
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Build output (Next.js)
+.next
+out
+
+# Logs
+*.log
+
+# Docker-related
+Dockerfile
+docker-compose.yml
+docker-compose*.yml
